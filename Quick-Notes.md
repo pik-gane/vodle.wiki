@@ -1,7 +1,9 @@
-This is just a collection of quick notes that might become Issues, Discussion items, etc.
+This is just a collection of quick notes that might become Issues, Discussion items, Action items, etc.
 
 # Fixes
 
+- sometimes poll seems to have ended (incomplete syncing) even after logging out and in again
+- Venn diagram w small shares not working
 - email remove period after title
 - in app: back button does not work after opening imprint or privacy, privacy fonts missing, deep links not working
 - dismiss dialogs on leaveview
@@ -59,6 +61,15 @@ This is just a collection of quick notes that might become Issues, Discussion it
 - use vodle logo in running text?
 - web app: tooltips?
 
+### Delegation
+- don't show exact no. of effective delegations, only direct incoming delegations and no. of effective no. up to 10, then >10.
+- use max on cycle. if on cycle, activate slider and show a note below it (a triangle with a "!" ?), make knob dashed when smaller than max, in that case show max as solid disc like in acyclic delegation
+
+### Intro poll-wide budget threshold and unit
+- algo: 
+	- if there is a threshold: sum up shares of all options below treshold. if still below threshold, add options bottom-to-top until threshold is met. use lottery between these options to assign the sum of shares to one of them.
+	- then, if the budget splits into k equal units: put shares in a random order and position on a pie chart, then give each unit to the pie containing angle 2pi/k. 
+
 
 ## "Moderation" View
 
@@ -98,3 +109,67 @@ icon: ‘assets://icon/icon-notify’,
 smallIcon: ‘assets://icon/icon-notify-small’
 ```
 - deep links: https://ionicframework.com/docs/native/deeplinks https://capacitorjs.com/docs/guides/deep-links 
+- identity vault: https://devdactic.com/ionic-identity-vault/
+- page transitions, gestures: https://ionicframework.com/blog/building-interactive-ionic-apps-with-gestures-and-animations/
+- performance: https://ionicframework.com/blog/5-tips-to-improve-ionic-angular-app-performance/  https://ionicframework.com/blog/guest-post-ionic-angular-performance-tuning/  https://developers.google.com/web/tools/lighthouse/#devtools
+- AOT https://angular.io/guide/aot-compiler
+- sponsor button: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository#about-funding-files
+- f-droid deployment: https://f-droid.org/en/contribute/
+- badges in corners: https://forum.ionicframework.com/t/how-to-add-a-badge-to-a-icon-inside-a-ion-button/70868
+- pubkey encrypt: https://www.npmjs.com/package/libsodium-wrappers https://doc.libsodium.org/public-key_cryptography/authenticated_encryption https://dev.to/paragonie/sodium-plus-a-positive-cryptography-experience-for-javascript-developers-2p08
+	- signing without encryption: https://libsodium.gitbook.io/doc/public-key_cryptography/public-key_signatures
+	- then also replace hashing by it! https://doc.libsodium.org/hashing/generic_hashing
+- https://www.npmjs.com/package/libsodium-wrappers
+- error handling: https://pkief.medium.com/global-error-handling-in-angular-ea395ce174b1 https://www.valentinog.com/blog/error/
+- mailto links: https://stackoverflow.com/questions/30355577/mailto-links-not-opening-mail-app-on-android-in-cordova-app
+- event capturing: https://developer.mozilla.org/en-US/docs/Web/API/Event/stopPropagation
+- capacitor resources: https://capacitorjs.com/docs/guides/splash-screens-and-icons
+- web share API: https://www.w3.org/TR/web-share/
+- network: https://www.freecodecamp.org/news/how-to-check-internet-connection-status-with-javascript/ , https://enappd.com/blog/detect-wifi-and-data-network-in-ionic-5-apps/173/
+- background mode: https://ionicframework.com/docs/native/background-mode
+- accessibility: https://ionicframework.com/docs/native/mobile-accessibility https://github.com/phonegap/phonegap-mobile-accessibility
+- local notifications: https://developmobileapplications.com/local-notification-in-ionic-capacitor-example https://capacitorjs.com/docs/apis/local-notifications https://ionicframework.com/docs/native/local-notifications https://whatwebcando.today/local-notifications.html
+- services: https://www.joshmorony.com/when-to-use-providersservicesinjectables-in-ionic/
+- swiping: https://ionicframework.com/docs/angular/slides
+- gestures https://indepth.dev/posts/1256/gestures-in-an-angular-application
+- efficient dom updates: https://eliteionic.com/tutorials/increasing-performance-with-efficient-dom-writes-in-ionic-2/
+- sending emails from android: https://developer.android.com/guide/components/intents-filters
+- magic links in android: https://developer.android.com/training/app-links/
+- picking contacts in android: https://stackoverflow.com/questions/7330165/how-to-access-contacts-in-my-android-program
+- reactive forms and validation https://ionicthemes.com/tutorials/forms-and-validation-in-ionic
+	- https://www.elite-corner.com/2020/07/angular-email-validation-in-reactive-form-with-example.html
+- buttons: https://www.uxmatters.com/mt/archives/2012/05/7-basic-best-practices-for-buttons.php
+- pouchdb
+	- cors: https://pouchdb.com/errors.html
+	- add-cors-to-couchdb http://localhost:5984 -u admin -p password
+- pgp https://www.loginradius.com/blog/async/using-pgp-encryption-with-nodejs/ and https://www.npmjs.com/package/openpgp#sign-and-verify-cleartext-messages
+- symm encrypt:
+  - https://javascript.plainenglish.io/a-simple-encryption-library-in-node-js-with-typescript-d72c294998bf
+- logger:
+	- https://ritzlgrmft.github.io/ionic-logging-service//service/classes/Logger.html
+- blake2s https://github.com/dchest/blake2s-js
+
+### Couchdb
+- sessions https://docs.couchdb.org/en/stable/api/server/authn.html
+- docker: https://github.com/apache/couchdb-docker/blob/master/README.md
+- config: https://docs.couchdb.org/en/latest/config/couchdb.html?highlight=max_document_size
+- best practices https://github.com/jo/couchdb-best-practices#document-modeling
+- changes feed https://docs.couchdb.org/en/stable/api/database/changes.html#changes
+  - continuous or eventsource w heartbeat, filter with _selector
+- prevent user creation https://serverfault.com/questions/742184/couchdb-user-creation-without-authentication-standard-behavior
+- validation https://stackoverflow.com/questions/50078005/creating-a-validation-with-couchdb-fauxton
+
+### Storage: 
+- https://pouchdb.com/2015/04/05/filtered-replication.html
+- https://pouchdb.com/guides/replication.html
+- https://www.joshmorony.com/case-study-a-complex-couchdbpouchdb-application-in-ionic/
+- https://www.joshmorony.com/offline-syncing-in-ionic-2-with-pouchdb-couchdb/	
+- https://github.com/ionic-team/ionic-storage
+
+### I18n
+- https://ionicframework.com/docs/v3/developer-resources/ng2-translate/
+- https://phrase.com/blog/posts/localize-angular-applications-with-built-in-i18n-module/
+- https://phrase.com/blog/posts/localizing-ionic-applications-with-ngx-translate/
+- https://github.com/ngx-translate/core#4-define-the-translations
+- direction
+  - https://www.w3.org/International/questions/qa-html-dir
