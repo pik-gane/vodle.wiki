@@ -70,6 +70,24 @@ This is just a collection of quick notes that might become Issues, Discussion it
 	- if there is a threshold: sum up shares of all options below treshold. if still below threshold, add options bottom-to-top until threshold is met. use lottery between these options to assign the sum of shares to one of them.
 	- then, if the budget splits into k equal units: put shares in a random order and position on a pie chart, then give each unit to the pie containing angle 2pi/k. 
 
+## vodle button for website or browser
+
+### technologies
+- chrome extensions
+- firefox plugins
+- getting tables (similar for lists) in jquery: https://stackoverflow.com/questions/10434711/how-to-iterate-through-a-table-rows-and-get-the-cell-values-using-jquery/25171001
+
+## Delegation
+
+1. full delegation if no cycle / or with cycle (then take max wap on cycle?)
+2. delegate rating of individual options
+3. delegate conditionally:
+ - limit path length
+    - if directly violated, delegation fails
+    - if new delegation violates constraints of dependents, warn that this will break earlier delegations
+    - if break, break all violated at once
+ - limit total weight?
+
 
 ## "Moderation" View
 
