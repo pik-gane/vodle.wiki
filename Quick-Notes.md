@@ -117,6 +117,10 @@ This is just a collection of quick notes that might become Issues, Discussion it
 			- https://developer.chrome.com/docs/devtools/recorder/
 	- https://github.com/Boavizta/boagent
 
+## Workflow
+
+- add Minna's comments to CONTRIBUTING.md and en.json
+- add terminology in Crowdin's terminology tool
 
 # Useful links
 
