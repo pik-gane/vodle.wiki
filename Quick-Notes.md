@@ -120,7 +120,7 @@ This is just a collection of quick notes that might become Issues, Discussion it
 ## Workflow
 
 - add Minna's comments to CONTRIBUTING.md and en.json
-- add terminology in Crowdin's terminology tool
+- add glossary in Crowdin's glossary tool: https://crowdin.com/project/vodle/resources/glossary
 
 # Useful links
 
@@ -195,3 +195,6 @@ smallIcon: ‘assets://icon/icon-notify-small’
 - https://github.com/ngx-translate/core#4-define-the-translations
 - direction
   - https://www.w3.org/International/questions/qa-html-dir
+- crowdin:
+  - glossary: https://support.crowdin.com/glossary/?q=glossary
+
