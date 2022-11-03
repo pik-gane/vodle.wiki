@@ -32,6 +32,7 @@ This is just a collection of quick notes that might become Issues, Discussion it
 - default wap slider responsiveness
 - faq: wap instead of rating
 - fuzzy dots in front when not showing live results
+- make light pie slightly smaller to clarify that dark part is pie piece
 - privacy footer in poll page
 - remove delegate note from welcome msg. as long as not implemented
 - remember live results toggle state
